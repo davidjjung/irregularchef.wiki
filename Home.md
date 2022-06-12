@@ -7,4 +7,5 @@
 
 ## Credits
 A big thanks to dannyk11 for helping out with the original sprite workload!
+
 Another large thanks to Evo for assisting with the artwork in 1.0.1.
